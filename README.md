@@ -1,6 +1,6 @@
 # Hi, I'm Emeka Maduakonam (Greywolf023) 👋
 
-**Data Analyst (MSc IT, University of the West of Scotland) · Product Designer transitioning into Data & AI Evaluation**
+**Product Designer and Data Science, AI & Statistics · MSc IT, University of the West of Scotland**
 
 I bring a Product Design background—user journey thinking, visual clarity, and stakeholder empathy—into **data analytics, predictive modelling, and AI safety evaluation**. My focus is turning messy real-world datasets and model outputs into clear, actionable decisions.
 
